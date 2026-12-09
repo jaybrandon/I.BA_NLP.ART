@@ -222,3 +222,8 @@ __marimo__/
 models/
 
 wandb/
+
+CLAUDE.md
+docs/context.md
+docs/context/
+docs/slides/
